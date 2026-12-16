@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">OneV</string>
+    <string name="brand_wordmark">onev</string>
+    <string name="brand_tagline">Floating Window Manager</string>
+    <string name="about_copyright">Copyright © 2026 OneV. All rights reserved.</string>
+    <string name="about_installed_by">Installed by fruv3nnn</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Sidebar status</string>
+    <string name="notification_channel_description">Ongoing notification shown while the OneV sidebar is running.</string>
+    <string name="notification_title">OneV sidebar is running</string>
+    <string name="notification_text">Swipe from the screen edge to open your apps.</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_done">Done</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_not_now">Not now</string>
+    <string name="action_continue">Continue</string>
+    <string name="state_granted">Granted</string>
+    <string name="state_not_granted">Not granted</string>
+    <string name="state_allowed">Allowed</string>
+    <string name="state_not_allowed">Not allowed</string>
+
+    <!-- Navigation / shell -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="top_running">RUNNING</string>
+    <string name="top_off">OFF</string>
+    <string name="top_tagline">FLOATING WINDOW MANAGER</string>
+    <string name="title_home">OneV</string>
+    <string name="title_apps">Installed apps</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_floating">Floating windows</string>
+    <string name="title_appearance">Appearance</string>
+    <string name="title_permissions">Permissions &amp; compatibility</string>
+    <string name="title_about">About OneV</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Launcher / browser / floating panel -->
+    <string name="launcher_floating_launcher">FLOATING LAUNCHER</string>
+    <string name="launcher_floating_panel">FLOATING PANEL</string>
+    <string name="launcher_float">Float</string>
+    <string name="launcher_close_launcher">Close launcher</string>
+    <string name="launcher_restore_panel">Restore panel</string>
+    <string name="launcher_close_panel">Close panel</string>
+    <string name="launcher_search_placeholder">Search apps</string>
+    <string name="launcher_reorder">Reorder</string>
+    <string name="launcher_done">Done</string>
+    <string name="launcher_collapse">Back to dock</string>
+    <string name="launcher_section_pinned">Pinned</string>
+    <string name="launcher_section_recent">Recent</string>
+    <string name="launcher_section_all">All apps</string>
+    <string name="launcher_section_results">Results</string>
+    <string name="launcher_section_order">Custom order</string>
+    <string name="launcher_empty_no_match">NO MATCH</string>
+    <string name="launcher_empty">EMPTY</string>
+    <string name="launcher_no_match_query">No apps match \"%1$s\".</string>
+    <string name="launcher_empty_catalog">No launchable apps found on this device yet.</string>
+    <string name="launcher_empty_nothing">Nothing to show here yet.</string>
+    <string name="launcher_footer_apps">%1$d APPS · TAP STAR TO PIN</string>
+
+    <!-- Components -->
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_move_up">Move %1$s up</string>
+    <string name="cd_move_down">Move %1$s down</string>
+    <string name="cd_pin">Pin %1$s</string>
+    <string name="cd_unpin">Unpin %1$s</string>
+    <string name="dialog_brand">ONEV</string>
+
+    <!-- Compact dock -->
+    <string name="dock_browser">Open application browser</string>
+    <string name="dock_empty">No apps</string>
+    <string name="dock_content_desc">OneV app dock</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_section_status">SIDEBAR STATUS</string>
+    <string name="dashboard_running">Sidebar is running</string>
+    <string name="dashboard_off">Sidebar is off</string>
+    <string name="dashboard_need_overlay">OneV needs overlay access before it can place the edge handle over other apps.</string>
+    <string name="dashboard_running_desc">Swipe from the %1$s edge handle to pull the dock. Tap the handle to open it directly.</string>
+    <string name="dashboard_overlay_granted_off">Overlay access is granted. Enable the sidebar to place the edge handle.</string>
+    <string name="dashboard_grant_overlay">Grant overlay access</string>
+    <string name="dashboard_enable">Enable sidebar</string>
+    <string name="dashboard_open_drawer">Open dock</string>
+    <string name="dashboard_stop">Stop sidebar</string>
+    <string name="dashboard_msg_starting">Starting the sidebar…</string>
+    <string name="dashboard_msg_start_failed">Unable to start the sidebar service.</string>
+    <string name="dashboard_msg_overlay_started">Overlay access granted. Starting the sidebar…</string>
+    <string name="dashboard_msg_overlay_failed">Overlay access granted, but the sidebar service could not be started.</string>
+    <string name="dashboard_msg_open_failed">Unable to open the dock.</string>
+    <string name="dashboard_msg_stopping">Stopping the sidebar…</string>
+    <string name="dashboard_stat_apps">APPS</string>
+    <string name="dashboard_stat_pinned">PINNED</string>
+    <string name="dashboard_stat_panels">PANELS</string>
+    <string name="dashboard_compatibility">COMPATIBILITY</string>
+    <string name="dashboard_info_freeform">Freeform windows</string>
+    <string name="dashboard_info_notifications">Notifications</string>
+    <string name="dashboard_notif_on">On</string>
+    <string name="dashboard_overlay_access">Overlay access</string>
+    <string name="dashboard_granted">Granted</string>
+    <string name="dashboard_not_granted">Not granted</string>
+    <string name="dashboard_permissions_title">Permissions &amp; compatibility</string>
+    <string name="dashboard_permissions_sub">Overlay, notifications, battery, boot</string>
+    <string name="dashboard_how_title">HOW IT WORKS</string>
+    <string name="dashboard_step1">Swipe from the edge handle — or tap it — to pull the app dock into view.</string>
+    <string name="dashboard_step2">Pick an app. The dock dismisses itself, the app opens and the handle returns.</string>
+    <string name="dashboard_step3">Tap the search icon in the dock to open the application browser: search, pin, and reorder apps.</string>
+    <string name="dashboard_step4">Tap Float in the browser header to keep the launcher as a movable OneV panel: drag it, resize it, minimize it, or close it.</string>
+    <string name="dashboard_disclaimer">Hiding the dock only dismisses the launcher surface. Stopping the sidebar removes the edge handle and closes every floating panel. Android and device vendors may stop the background service at any time.</string>
+    <string name="dashboard_dialog_overlay_title">Allow display over other apps</string>
+    <string name="dashboard_dialog_overlay_message">OneV draws its edge handle and floating launcher panels on top of other apps. Android needs your permission before OneV can show them.\n\nOn the next screen, find OneV and enable \"Allow display over other apps\". When you come back with the permission granted, the sidebar starts automatically.</string>
+    <string name="dashboard_msg_overlay_settings_failed">Unable to open the overlay settings screen on this device.</string>
+    <string name="edge_left">left</string>
+    <string name="edge_right">right</string>
+
+    <!-- Installed apps -->
+    <string name="apps_filter_placeholder">Filter installed apps</string>
+    <string name="apps_count_all">%1$d APPS</string>
+    <string name="apps_count_filtered" tools:ignore="PluralsCandidate">%1$d OF %2$d APPS</string>
+    <string name="apps_reorder">Reorder</string>
+    <string name="apps_clear_filter_note">Clear the filter to reorder apps.</string>
+    <string name="apps_empty_no_match">NO MATCH</string>
+    <string name="apps_empty_no_apps">NO APPS</string>
+    <string name="apps_no_match_query">No installed app matches \"%1$s\".</string>
+    <string name="apps_empty_catalog">No launchable apps found on this device yet.</string>
+    <string name="apps_order_recents">ORDER &amp; RECENTS</string>
+    <string name="apps_reset_order">Reset order</string>
+    <string name="apps_clear_recents">Clear recents</string>
+    <string name="apps_msg_order_reset">Custom order reset to alphabetical.</string>
+    <string name="apps_msg_recents_cleared">Recent launches cleared.</string>
+    <string name="apps_footer">Lists every launchable app reported by Android\'s PackageManager. Tap the star to pin an app so it appears first in the dock. Launching an app records it in the engine\'s recent usage.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_section">PINNED APPS</string>
+    <string name="favorites_empty_title">No pinned apps yet</string>
+    <string name="favorites_empty_body">Tap the star beside an app in the dock, application browser, floating panel or Installed apps to pin it. Pinned apps appear first in the dock and keep your custom order.</string>
+    <string name="favorites_browse">Browse installed apps</string>
+    <string name="favorites_header_desc">These apps lead the dock. Use the arrows to reorder them, tap a row to launch, or tap the star to unpin.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_configure">CONFIGURE</string>
+    <string name="settings_floating_title">Floating windows</string>
+    <string name="settings_floating_sub">Freeform requests and OneV launcher panels</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_appearance_sub">Theme, edge handle, dock/browser behaviour</string>
+    <string name="settings_permissions_title">Permissions &amp; compatibility</string>
+    <string name="settings_permissions_sub">Overlay, notifications, battery, boot</string>
+    <string name="settings_section_language">LANGUAGE</string>
+    <string name="settings_language_title">App language</string>
+    <string name="settings_language_sub">Applies immediately without reinstalling; saved permanently.</string>
+    <string name="settings_language_id">Bahasa Indonesia</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_about_title">About OneV</string>
+    <string name="settings_about_sub">Version, architecture, honest limitations</string>
+    <string name="settings_section_engine">ENGINE</string>
+    <string name="settings_engine_core">Core engine</string>
+    <string name="settings_engine_apps">Apps in catalog</string>
+    <string name="settings_engine_pinned">Pinned apps</string>
+    <string name="settings_engine_panels">Floating panels</string>
+    <string name="settings_engine_panels_value" tools:ignore="PluralsCandidate">%1$d of 3</string>
+    <string name="settings_engine_theme">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+
+    <!-- Floating windows -->
+    <string name="floating_section_freeform">FREEFORM APPS</string>
+    <string name="freeform_headline_supported">Freeform reported</string>
+    <string name="freeform_headline_not_reported">Not reported</string>
+    <string name="freeform_headline_low_ram">Unavailable (low-RAM device)</string>
+    <string name="freeform_expl_supported">The system reports freeform window management (FEATURE_FREEFORM_WINDOW_MANAGEMENT = true). While the preference is on, OneV asks the system to launch the app with floating bounds through ActivityOptions.setLaunchBounds. This is still a request, not a guarantee: manufacturers can ignore it and open the app full screen.</string>
+    <string name="freeform_expl_not_reported">The system does not report freeform support (FEATURE_FREEFORM_WINDOW_MANAGEMENT = false). OneV still sends a launch-bounds request through the public ActivityOptions.setLaunchBounds API, but on devices such as Android 11/XOS that request is usually ignored. OneV then tries split screen; if that is unavailable too, the app opens full screen. A successful setLaunchBounds call does not prove a freeform window appeared. If the device\'s Developer options have no freeform toggle, OneV cannot enable it without hidden APIs or root.</string>
+    <string name="freeform_expl_low_ram">Low-RAM devices disable freeform windows. Apps open full screen.</string>
+    <string name="floating_requested_width">Requested window width</string>
+    <string name="floating_requested_height">Requested window height</string>
+    <string name="floating_freeform_note">Bounds are computed in Rust, centered in the work area and clamped to the usable screen. OneV can only request bounds through ActivityOptions.setLaunchBounds. It cannot move, resize or close another app\'s window with public APIs — freeform controls are provided by the system when the device supports them.</string>
+    <string name="floating_open_dev_options">Open developer options</string>
+    <string name="floating_dev_options_hint">On some Android 11 or OEM builds, try enabling \"Enable freeform windows\" and/or \"Force activities to be resizable\" in Developer options. If those options are missing (common on ROMs such as XOS), the device build does not expose freeform to third-party apps and OneV cannot enable it without hidden APIs or root. OneV then tries split screen; if that is unsupported too, the app opens full screen or uses OneV\'s own floating panel.</string>
+    <string name="floating_dev_options_failed">Unable to open Developer options on this device.</string>
+    <string name="floating_panels_section">ONEV FLOATING PANELS</string>
+    <string name="floating_panels_desc">Panels are OneV\'s own overlay windows: a compact launcher you can keep on screen next to other apps. Up to 3 at a time.</string>
+    <string name="floating_no_panels">No floating panels open.</string>
+    <string name="floating_panel_minimized">Minimized · drag the pill to move it</string>
+    <string name="floating_panel_restore">Restore</string>
+    <string name="floating_panel_minimize">Minimize</string>
+    <string name="floating_panel_close_cd">Close %1$s</string>
+    <string name="floating_new_panel">New floating panel</string>
+    <string name="floating_msg_overlay_required">Overlay access is required before a panel can be shown. Grant it in Permissions.</string>
+    <string name="floating_msg_service_failed">Unable to start the sidebar service.</string>
+    <string name="floating_msg_panel_opened">Panel opened. Drag its header to move it, or its bottom-right corner to resize.</string>
+    <string name="floating_msg_panel_limit">Panel limit reached (3). Close a panel first.</string>
+    <string name="floating_open_permissions">Open permissions</string>
+    <string name="floating_sidebar_not_running">Sidebar is not running yet</string>
+    <string name="floating_actions_section">WHAT EACH ACTION DOES</string>
+    <string name="floating_action_hide_title">Hide dock</string>
+    <string name="floating_action_hide_body">Dismisses only the launcher surface that slides in from the edge. The sidebar service, edge handle and floating panels stay active.</string>
+    <string name="floating_action_minimize_title">Minimize panel</string>
+    <string name="floating_action_minimize_body">Collapses a OneV panel into a small pill docked to the nearest side. Its search text is kept; restore brings it back where it was.</string>
+    <string name="floating_action_close_title">Close panel</string>
+    <string name="floating_action_close_body">Removes that OneV panel window and its transient search query. Other panels and the sidebar are unaffected.</string>
+    <string name="floating_action_close_app_title">Close or stop an app</string>
+    <string name="floating_action_close_app_body">OneV never force-stops other apps. Use Android\'s Recents or App info to close an app; closing a OneV panel does not stop the app launched from it.</string>
+
+    <!-- Appearance -->
+    <string name="appearance_theme_section">THEME</string>
+    <string name="appearance_theme_note">OneV is strictly monochrome. System follows Android\'s dark-mode setting.</string>
+    <string name="appearance_handle_section">EDGE HANDLE</string>
+    <string name="appearance_handle_left">Left edge</string>
+    <string name="appearance_handle_right">Right edge</string>
+    <string name="appearance_handle_position">Vertical position</string>
+    <string name="appearance_handle_width">Handle width</string>
+    <string name="appearance_handle_height">Handle height</string>
+    <string name="appearance_handle_opacity">Handle opacity</string>
+    <string name="appearance_handle_tap_title">Open dock on tap</string>
+    <string name="appearance_handle_tap_desc">Tapping the handle opens the dock directly; swiping still works.</string>
+    <string name="appearance_drawer_section">BROWSER &amp; DOCK</string>
+    <string name="appearance_dock_width">Compact dock width</string>
+    <string name="appearance_drawer_width">Application browser width</string>
+    <string name="appearance_drawer_note">Browser width is a fraction of the screen width, clamped between 280dp and 480dp by the Rust engine.</string>
+    <string name="appearance_dim_title">Dim background</string>
+    <string name="appearance_dim_desc">Darken the app behind the dock/browser.</string>
+    <string name="appearance_show_labels_title">Show app labels in browser</string>
+    <string name="appearance_show_labels_desc">The compact dock is always icon-only; names appear on long-press. Browser and floating panels can show labels.</string>
+    <string name="appearance_haptics_title">Haptic feedback</string>
+    <string name="appearance_haptics_desc">A short tick when the edge drag starts and when the handle is tapped.</string>
+    <string name="appearance_reduce_motion_title">Reduce motion</string>
+    <string name="appearance_reduce_motion_desc">Skip dock slide and handle size animations.</string>
+    <string name="appearance_reset_section">RESET</string>
+    <string name="appearance_reset_button">Restore default appearance</string>
+    <string name="appearance_preview">PREVIEW</string>
+
+    <!-- Permissions -->
+    <string name="perm_section_required">REQUIRED FOR OVERLAYS</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_sub_granted">Granted — OneV can draw the edge handle and floating panels.</string>
+    <string name="perm_overlay_sub_denied">Not granted — required for the edge handle and floating panels.</string>
+    <string name="perm_overlay_trailing_allowed">ALLOWED</string>
+    <string name="perm_overlay_trailing_denied">DENIED</string>
+    <string name="perm_overlay_note">OneV uses this permission only to draw its own edge handle, dock/browser and launcher panels on top of other apps. It cannot read or control other apps\' windows.</string>
+    <string name="perm_notif_section">NOTIFICATIONS</string>
+    <string name="perm_notif_title">Foreground service notification</string>
+    <string name="perm_notif_sub_allowed_req">Allowed — the ongoing notification keeps the running sidebar visible and stoppable.</string>
+    <string name="perm_notif_sub_allowed">Enabled on this Android version.</string>
+    <string name="perm_notif_sub_denied_req">Not allowed — the service still runs, but Android 13+ may hide its notification.</string>
+    <string name="perm_notif_sub_not_required">Not required on this Android version.</string>
+    <string name="perm_notif_trailing_on">ON</string>
+    <string name="perm_notif_trailing_off">OFF</string>
+    <string name="perm_notif_trailing_na">N/A</string>
+    <string name="perm_notif_note">While the sidebar is active, OneV shows one low-priority ongoing notification with a Stop action. Android 13 and newer require permission before an app can show it.</string>
+    <string name="perm_notif_allow_button">Allow notifications</string>
+    <string name="perm_battery_section">BATTERY</string>
+    <string name="perm_battery_title">Battery optimization</string>
+    <string name="perm_battery_sub_exempt">OneV is exempt from battery optimization.</string>
+    <string name="perm_battery_sub_optimized">Not exempt. Some devices may pause or stop the sidebar after the screen turns off.</string>
+    <string name="perm_battery_trailing_exempt">EXEMPT</string>
+    <string name="perm_battery_trailing_optimized">OPTIMIZED</string>
+    <string name="perm_startup_section">STARTUP</string>
+    <string name="perm_boot_title">Launch sidebar on boot</string>
+    <string name="perm_boot_desc">After a reboot or app update, OneV asks the system to start the sidebar if overlay access is still granted. The OS may refuse background starts.</string>
+    <string name="perm_compat_section">DEVICE COMPATIBILITY</string>
+    <string name="perm_compat_low_ram">Low-RAM device</string>
+    <string name="perm_compat_yes">Yes</string>
+    <string name="perm_compat_no">No</string>
+    <string name="perm_compat_overlay_now">Overlay access now</string>
+    <string name="perm_compat_android_version">Android version</string>
+    <string name="perm_compat_manufacturer">Device manufacturer</string>
+    <string name="perm_compat_model">Device model</string>
+    <string name="perm_compat_api_level">API level</string>
+    <string name="perm_compat_freeform_status">Freeform request status</string>
+    <string name="perm_compat_freeform_feature">System freeform feature</string>
+    <string name="perm_compat_pip">Picture-in-Picture</string>
+    <string name="perm_compat_notif_perm">Notification permission</string>
+    <string name="perm_compat_fgs">Sidebar foreground service</string>
+    <string name="perm_compat_fgs_running">Running</string>
+    <string name="perm_compat_fgs_stopped">Not running</string>
+    <string name="perm_compat_notif_granted">Allowed</string>
+    <string name="perm_compat_notif_denied">Not allowed</string>
+    <string name="perm_compat_dev_freeform">Developer option: Enable freeform windows</string>
+    <string name="perm_compat_dev_force_resizable">Developer option: Force activities to be resizable</string>
+    <string name="perm_compat_dev_unknown">Unknown / unreadable</string>
+    <string name="perm_msg_notif_granted">Notification permission granted.</string>
+    <string name="perm_msg_notif_denied">Notification permission was not granted. The sidebar can still run, but Android 13+ may hide its ongoing notification.</string>
+    <string name="perm_dialog_notif_runtime_title">Allow notifications</string>
+    <string name="perm_dialog_notif_settings_title">Notification settings</string>
+    <string name="perm_dialog_notif_runtime_message">Android 13 and newer ask for notification permission per app. OneV shows one low-priority ongoing notification while the sidebar is running, with a Stop action.\n\nTap Continue and choose Allow. You can revoke this at any time in system settings.</string>
+    <string name="perm_dialog_notif_settings_message">OneV shows a low-priority ongoing notification while the sidebar runs. Use the next screen to review notification settings for OneV.</string>
+    <string name="perm_msg_notif_settings_failed">Unable to open notification settings on this device.</string>
+    <string name="perm_dialog_battery_message">Android may pause or stop background services to save battery, and some manufacturers are more aggressive than others.\n\nOn the next screen (Battery optimization), choose OneV and set it to \"Don\'t optimize\" or \"Unrestricted\". OneV cannot guarantee background execution either way.</string>
+    <string name="perm_msg_battery_settings_failed">Unable to open battery optimization settings on this device.</string>
+
+    <!-- Launch feedback -->
+    <string name="launch_error_no_activity">No launcher activity found for %1$s.</string>
+    <string name="launch_error_failed">Unable to launch app.</string>
+    <string name="launch_error_catalog">App is not available in the catalog.</string>
+    <string name="engine_error_panel_limit">Panel limit reached (3). Close a floating panel first.</string>
+    <string name="engine_error_unknown_package">App is not available in the catalog.</string>
+    <string name="engine_error_generic">Something went wrong in the engine.</string>
+
+    <!-- Edge handle -->
+    <string name="handle_content_description">OneV edge handle</string>
+    <string name="handle_open_action">Open OneV dock</string>
+
+    <!-- About -->
+    <string name="about_subtitle">A floating sidebar launcher with a Rust core engine and a native Android shell.</string>
+    <string name="about_info_version">Version</string>
+    <string name="about_info_build_type">Build type</string>
+    <string name="about_info_core">Core engine</string>
+    <string name="about_info_sdk">Min / target SDK</string>
+    <string name="about_info_ui">UI</string>
+    <string name="about_section_architecture">ARCHITECTURE</string>
+    <string name="about_bullet_rust">Rust core (onev-core) owns configuration, the app catalog, search ranking, favorites, custom order, usage, the sidebar state machine and all window geometry. It is compiled to libonev_core.so for arm64-v8a, armeabi-v7a and x86_64.</string>
+    <string name="about_bullet_kotlin">Kotlin is a thin platform layer: WindowManager overlays, PackageManager discovery, Activity launching, permissions and Compose rendering.</string>
+    <string name="about_bullet_ui">Every UI change is a JSON command to the engine; the UI renders immutable snapshots and persists one JSON state document through DataStore.</string>
+    <string name="about_section_real">WHAT IS REAL</string>
+    <string name="about_bullet_state">Edge handle drag, dock open/close decisions and one-shot launch plans are computed by the Rust state machine.</string>
+    <string name="about_bullet_catalog">Installed apps come only from Android\'s PackageManager launcher query — no hardcoded list and no placeholder icons.</string>
+    <string name="about_bullet_panels">Floating panels are OneV\'s own overlay windows: move, resize, minimize, restore and close are fully functional and enforced by Rust geometry.</string>
+    <string name="about_bullet_freeform">Freeform for other apps is requested with public ActivityOptions.setLaunchBounds. OneV sends the bounds request whenever the freeform preference is on (except on low-RAM devices), but the system/OEM remains the final authority and the app may open full screen.</string>
+    <string name="about_section_limits">HONEST LIMITATIONS</string>
+    <string name="about_limit_other_windows">OneV cannot move, resize or close other apps\' windows with public Android APIs. Freeform captions and controls are provided by the system when available.</string>
+    <string name="about_limit_freeform">Freeform support varies by manufacturer and may require developer options such as \"Enable freeform windows\" or \"Force activities to be resizable\". If the device build does not expose freeform, apps open full screen.</string>
+    <string name="about_limit_service">The sidebar is a foreground service. Android and manufacturer battery managers may stop it; permanence in the background is not guaranteed.</string>
+    <string name="about_limit_no_root">No root, no hidden APIs, no accessibility service, no shell commands.</string>
+    <string name="about_limit_testing">This build was verified with Rust unit tests, JVM unit tests, compilation and lint — not on a physical device or emulator in the build environment.</string>
+
+    <string name="launch_split_requested">Trying to open the app in split screen.</string>
+    <string name="launch_normal_fallback">The device does not support the requested window mode. The app opened normally.</string>
+    <string name="launch_normal_direct">Opened full screen.</string>
+    <string name="launch_mode_title">App launch mode</string>
+    <string name="launch_mode_desc">OneV picks the best available mode. Every mode is still a request to Android and the system may ignore it.</string>
+    <string name="launch_mode_automatic">Automatic</string>
+    <string name="launch_mode_automatic_desc">Floating window, then split screen, then full screen.</string>
+    <string name="launch_mode_freeform">Prefer floating window</string>
+    <string name="launch_mode_freeform_desc">Sends launch bounds through the public API. If rejected, OneV tries split screen.</string>
+    <string name="launch_mode_split">Prefer split-screen</string>
+    <string name="launch_mode_split_desc">Requests an adjacent launch. Depends on the device multi-window support.</string>
+    <string name="launch_mode_normal">Always open normally</string>
+    <string name="launch_mode_normal_desc">Always open the app full screen.</string>
+    <string name="perm_dev_guide_section">DEVELOPER OPTIONS GUIDE</string>
+    <string name="perm_dev_guide_title">Enable freeform on Android</string>
+    <string name="perm_dev_guide_desc">This guide only applies when the ROM actually provides these options. Many ROMs, including some XOS builds, hide or remove freeform; OneV cannot force it without hidden APIs or root.</string>
+    <string name="perm_dev_step_1">Open Android Developer options. If not enabled yet, open Settings, About phone, then tap Build number seven times.</string>
+    <string name="perm_dev_step_2">Enable \"Enable freeform windows\".</string>
+    <string name="perm_dev_step_3">Enable \"Force activities to be resizable\".</string>
+    <string name="perm_dev_step_4">Restart the device.</string>
+    <string name="perm_dev_step_5">Return to OneV and open this screen to run the compatibility diagnostics.</string>
+    <string name="perm_dev_guide_manual">If the buttons below do not open the requested page, follow the manual steps above through system Settings.</string>
+    <string name="perm_dev_open_developer_options">Open Developer options</string>
+    <string name="perm_dev_open_app_details">Open OneV app details</string>
+    <string name="perm_dev_settings_failed">Unable to open the Settings page on this device. Follow the manual steps above.</string>
+    <string name="perm_compat_unknown">Unknown</string>
+    <string name="perm_compat_split">Split-screen support</string>
+    <string name="perm_compat_split_yes">Likely supported</string>
+    <string name="perm_compat_split_no">Likely unsupported</string>
+    <string name="perm_compat_write_secure">WRITE_SECURE_SETTINGS permission</string>
+    <string name="perm_secure_section">ADVANCED ACCESS (ADB)</string>
+    <string name="perm_secure_title">WRITE_SECURE_SETTINGS permission</string>
+    <string name="perm_secure_desc">Only ADB or Wireless Debugging can grant this permission. A normal app cannot grant it itself. OneV never changes any setting without the explicit buttons below.</string>
+    <string name="perm_secure_not_granted_hint">Run the command above from a computer, then reopen this screen. If ADB is unavailable you can ignore this feature; freeform still depends on ROM support.</string>
+    <string name="perm_secure_copy">Copy ADB command</string>
+    <string name="perm_secure_copied">ADB command copied to the clipboard.</string>
+    <string name="perm_secure_enable">Enable freeform settings</string>
+    <string name="perm_secure_restore">Restore original values</string>
+    <string name="perm_secure_enable_confirm">OneV will write two global settings that already exist on the ROM: %1$s = 1 and %2$s = 1. Original values are saved first and can be restored at any time. This permission does not guarantee freeform works.</string>
+    <string name="perm_secure_restore_confirm">OneV will restore the global settings to the values saved before OneV changed them.</string>
+    <string name="perm_secure_no_keys">The freeform settings were not found on this ROM. OneV does not create unknown settings.</string>
+    <string name="perm_secure_note">Only the documented AOSP keys (enable_freeform_support and force_resizable_activities) are touched, and only when they already exist. Every write is verified by reading it back. WRITE_SECURE_SETTINGS does not enable freeform by itself and behaviour may differ between manufacturers.</string>
+    <string name="perm_secure_enabled">Freeform settings enabled. Restart the device for them to take effect.</string>
+    <string name="perm_secure_restored">Original values restored. Restart the device for them to take effect.</string>
+    <string name="perm_secure_no_change">No change needed; the settings already have the requested values.</string>
+    <string name="perm_secure_err_not_granted">WRITE_SECURE_SETTINGS is not granted yet. Run the ADB command above.</string>
+    <string name="perm_secure_err_no_keys">The freeform settings do not exist on this ROM; nothing was changed.</string>
+    <string name="perm_secure_err_no_originals">No original values were saved, so there is nothing to restore.</string>
+    <string name="perm_secure_err_write">The settings write failed or could not be verified. No further changes were made.</string>
+    <string name="perm_compat_note">The values above are read live from the system when this screen opens. Split-screen support is inferred from the API level and low-RAM status because Android exposes no public API to confirm it. Overlay permission does not enable freeform: the overlay only draws the OneV handle, dock and panels. Freeform depends on system features and manufacturer policy; when it is not reported or is ignored, the app opens full screen and OneV cannot force it without hidden APIs or root. Overlay access can be revoked at any time, and foreground service execution is not guaranteed because manufacturer battery savers may stop it.</string>
+
+    <string name="launch_freeform_requested">Floating window request sent.</string>
+    <string name="launch_freeform_requested_unreported">Floating window request sent. The device does not report freeform support, so the system may open the app full screen.</string>
+</resources>

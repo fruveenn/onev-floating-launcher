@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Edge handle bar. -->
+    <path
+        android:fillColor="#FFFAFAFA"
+        android:pathData="M36,30h9v48h-9z" />
+    <!-- Launcher rows receding in contrast. -->
+    <path
+        android:fillColor="#FFFAFAFA"
+        android:fillAlpha="0.72"
+        android:pathData="M53,38h19v4h-19z" />
+    <path
+        android:fillColor="#FFFAFAFA"
+        android:fillAlpha="0.48"
+        android:pathData="M53,52h15v4h-15z" />
+    <path
+        android:fillColor="#FFFAFAFA"
+        android:fillAlpha="0.28"
+        android:pathData="M53,66h10v4h-10z" />
+</vector>

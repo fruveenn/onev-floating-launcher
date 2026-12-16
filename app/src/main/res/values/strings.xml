@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">OneV</string>
+    <string name="brand_wordmark">onev</string>
+    <string name="brand_tagline">Pengelola Jendela Mengambang</string>
+    <string name="about_copyright">Copyright © 2026 OneV. All rights reserved.</string>
+    <string name="about_installed_by">Installed by fruv3nnn</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Status sidebar</string>
+    <string name="notification_channel_description">Notifikasi berkelanjutan yang tampil saat sidebar OneV berjalan.</string>
+    <string name="notification_title">Sidebar OneV berjalan</string>
+    <string name="notification_text">Geser dari tepi layar untuk membuka aplikasi Anda.</string>
+    <string name="notification_action_stop">Hentikan</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Batal</string>
+    <string name="action_dismiss">Tutup</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_open_settings">Buka pengaturan</string>
+    <string name="action_not_now">Nanti saja</string>
+    <string name="action_continue">Lanjutkan</string>
+    <string name="state_granted">Diberikan</string>
+    <string name="state_not_granted">Belum diberikan</string>
+    <string name="state_allowed">Diizinkan</string>
+    <string name="state_not_allowed">Tidak diizinkan</string>
+
+    <!-- Navigation / shell -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_apps">Aplikasi</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="top_running">BERJALAN</string>
+    <string name="top_off">MATI</string>
+    <string name="top_tagline">PENGELOLA JENDELA MENGAMBANG</string>
+    <string name="title_home">OneV</string>
+    <string name="title_apps">Aplikasi terinstal</string>
+    <string name="title_favorites">Favorit</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="title_floating">Jendela mengambang</string>
+    <string name="title_appearance">Tampilan</string>
+    <string name="title_permissions">Izin &amp; kompatibilitas</string>
+    <string name="title_about">Tentang OneV</string>
+    <string name="cd_back">Kembali</string>
+
+    <!-- Launcher / browser / floating panel -->
+    <string name="launcher_floating_launcher">PELUNCUR MENGAMBANG</string>
+    <string name="launcher_floating_panel">PANEL MENGAMBANG</string>
+    <string name="launcher_float">Mengambang</string>
+    <string name="launcher_close_launcher">Tutup peluncur</string>
+    <string name="launcher_restore_panel">Pulihkan panel</string>
+    <string name="launcher_close_panel">Tutup panel</string>
+    <string name="launcher_search_placeholder">Cari aplikasi</string>
+    <string name="launcher_reorder">Ubah urutan</string>
+    <string name="launcher_done">Selesai</string>
+    <string name="launcher_collapse">Kembali ke dock</string>
+    <string name="launcher_section_pinned">Disematkan</string>
+    <string name="launcher_section_recent">Terbaru</string>
+    <string name="launcher_section_all">Semua aplikasi</string>
+    <string name="launcher_section_results">Hasil</string>
+    <string name="launcher_section_order">Urutan khusus</string>
+    <string name="launcher_empty_no_match">TIDAK COCOK</string>
+    <string name="launcher_empty">KOSONG</string>
+    <string name="launcher_no_match_query">Tidak ada aplikasi yang cocok dengan \"%1$s\".</string>
+    <string name="launcher_empty_catalog">Belum ada aplikasi yang dapat diluncurkan di perangkat ini.</string>
+    <string name="launcher_empty_nothing">Belum ada yang ditampilkan di sini.</string>
+    <string name="launcher_footer_apps">%1$d APLIKASI · KETUK BINTANG UNTUK MENYEMATKAN</string>
+
+    <!-- Components -->
+    <string name="cd_clear_search">Bersihkan pencarian</string>
+    <string name="cd_move_up">Pindahkan %1$s ke atas</string>
+    <string name="cd_move_down">Pindahkan %1$s ke bawah</string>
+    <string name="cd_pin">Sematkan %1$s</string>
+    <string name="cd_unpin">Lepas sematan %1$s</string>
+    <string name="dialog_brand">ONEV</string>
+
+    <!-- Compact dock -->
+    <string name="dock_browser">Buka browser aplikasi</string>
+    <string name="dock_empty">Tidak ada aplikasi</string>
+    <string name="dock_content_desc">Dock aplikasi OneV</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_section_status">STATUS SIDEBAR</string>
+    <string name="dashboard_running">Sidebar berjalan</string>
+    <string name="dashboard_off">Sidebar mati</string>
+    <string name="dashboard_need_overlay">OneV memerlukan akses overlay sebelum dapat menampilkan pegangan tepi di atas aplikasi lain.</string>
+    <string name="dashboard_running_desc">Geser pegangan tepi %1$s untuk menarik dock. Ketuk pegangan untuk membukanya langsung.</string>
+    <string name="dashboard_overlay_granted_off">Akses overlay sudah diberikan. Aktifkan sidebar untuk menampilkan pegangan tepi.</string>
+    <string name="dashboard_grant_overlay">Berikan akses overlay</string>
+    <string name="dashboard_enable">Aktifkan sidebar</string>
+    <string name="dashboard_open_drawer">Buka dock</string>
+    <string name="dashboard_stop">Hentikan sidebar</string>
+    <string name="dashboard_msg_starting">Memulai sidebar…</string>
+    <string name="dashboard_msg_start_failed">Tidak dapat memulai layanan sidebar.</string>
+    <string name="dashboard_msg_overlay_started">Akses overlay diberikan. Memulai sidebar…</string>
+    <string name="dashboard_msg_overlay_failed">Akses overlay diberikan, tetapi layanan sidebar tidak dapat dimulai.</string>
+    <string name="dashboard_msg_open_failed">Tidak dapat membuka dock.</string>
+    <string name="dashboard_msg_stopping">Menghentikan sidebar…</string>
+    <string name="dashboard_stat_apps">APLIKASI</string>
+    <string name="dashboard_stat_pinned">DISEMATKAN</string>
+    <string name="dashboard_stat_panels">PANEL</string>
+    <string name="dashboard_compatibility">KOMPATIBILITAS</string>
+    <string name="dashboard_info_freeform">Jendela freeform</string>
+    <string name="dashboard_info_notifications">Notifikasi</string>
+    <string name="dashboard_notif_on">Aktif</string>
+    <string name="dashboard_overlay_access">Akses overlay</string>
+    <string name="dashboard_granted">Diberikan</string>
+    <string name="dashboard_not_granted">Belum diberikan</string>
+    <string name="dashboard_permissions_title">Izin &amp; kompatibilitas</string>
+    <string name="dashboard_permissions_sub">Overlay, notifikasi, baterai, boot</string>
+    <string name="dashboard_how_title">CARA KERJA</string>
+    <string name="dashboard_step1">Geser pegangan tepi — atau ketuk — untuk membuka dock aplikasi.</string>
+    <string name="dashboard_step2">Pilih aplikasi. Dock menutup sendiri, aplikasi dibuka, dan pegangan kembali muncul.</string>
+    <string name="dashboard_step3">Ketuk ikon pencarian di dock untuk membuka browser aplikasi: cari, sematkan, dan atur urutan aplikasi.</string>
+    <string name="dashboard_step4">Ketuk Mengambang di header browser untuk menyimpan peluncur sebagai panel OneV yang bisa dipindah, diubah ukuran, diminimalkan, atau ditutup.</string>
+    <string name="dashboard_disclaimer">Menyembunyikan dock hanya menutup permukaan peluncur. Menghentikan sidebar menghapus pegangan tepi dan menutup semua panel mengambang. Android dan produsen perangkat dapat menghentikan layanan latar belakang kapan saja.</string>
+    <string name="dashboard_dialog_overlay_title">Izinkan tampilan di atas aplikasi lain</string>
+    <string name="dashboard_dialog_overlay_message">OneV menggambar pegangan tepi dan panel peluncur mengambang di atas aplikasi lain. Android memerlukan izin Anda sebelum OneV dapat menampilkannya.\n\nDi layar berikutnya, temukan OneV dan aktifkan \"Izinkan tampilan di atas aplikasi lain\". Saat Anda kembali dengan izin diberikan, sidebar akan mulai otomatis.</string>
+    <string name="dashboard_msg_overlay_settings_failed">Tidak dapat membuka layar pengaturan overlay di perangkat ini.</string>
+    <string name="edge_left">kiri</string>
+    <string name="edge_right">kanan</string>
+
+    <!-- Installed apps -->
+    <string name="apps_filter_placeholder">Saring aplikasi terinstal</string>
+    <string name="apps_count_all">%1$d APLIKASI</string>
+    <string name="apps_count_filtered" tools:ignore="PluralsCandidate">%1$d DARI %2$d APLIKASI</string>
+    <string name="apps_reorder">Ubah urutan</string>
+    <string name="apps_clear_filter_note">Hapus saringan untuk mengubah urutan aplikasi.</string>
+    <string name="apps_empty_no_match">TIDAK COCOK</string>
+    <string name="apps_empty_no_apps">TIDAK ADA APLIKASI</string>
+    <string name="apps_no_match_query">Tidak ada aplikasi terinstal yang cocok dengan \"%1$s\".</string>
+    <string name="apps_empty_catalog">Belum ada aplikasi yang dapat diluncurkan di perangkat ini.</string>
+    <string name="apps_order_recents">URUTAN &amp; TERBARU</string>
+    <string name="apps_reset_order">Atur ulang urutan</string>
+    <string name="apps_clear_recents">Hapus terbaru</string>
+    <string name="apps_msg_order_reset">Urutan khusus diatur ulang ke alfabetis.</string>
+    <string name="apps_msg_recents_cleared">Riwayat peluncuran terbaru dihapus.</string>
+    <string name="apps_footer">Menampilkan semua aplikasi yang dapat diluncurkan menurut PackageManager Android. Ketuk bintang untuk menyematkan aplikasi agar muncul lebih dulu di dock. Meluncurkan aplikasi mencatatnya di riwayat terbaru engine.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_section">APLIKASI DISEMATKAN</string>
+    <string name="favorites_empty_title">Belum ada aplikasi yang disematkan</string>
+    <string name="favorites_empty_body">Ketuk bintang di samping aplikasi di dock, browser aplikasi, panel mengambang, atau Aplikasi terinstal untuk menyematkannya. Aplikasi yang disematkan muncul lebih dulu di dock dan mempertahankan urutan khusus Anda.</string>
+    <string name="favorites_browse">Jelajahi aplikasi terinstal</string>
+    <string name="favorites_header_desc">Aplikasi ini memimpin dock. Gunakan panah untuk mengubah urutannya, ketuk baris untuk meluncurkan, atau ketuk bintang untuk melepas sematan.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_configure">KONFIGURASI</string>
+    <string name="settings_floating_title">Jendela mengambang</string>
+    <string name="settings_floating_sub">Permintaan freeform dan panel peluncur OneV</string>
+    <string name="settings_appearance_title">Tampilan</string>
+    <string name="settings_appearance_sub">Tema, pegangan tepi, perilaku dock/browser</string>
+    <string name="settings_permissions_title">Izin &amp; kompatibilitas</string>
+    <string name="settings_permissions_sub">Overlay, notifikasi, baterai, boot</string>
+    <string name="settings_section_language">BAHASA</string>
+    <string name="settings_language_title">Bahasa aplikasi</string>
+    <string name="settings_language_sub">Berlaku langsung tanpa instal ulang; tersimpan permanen.</string>
+    <string name="settings_language_id">Bahasa Indonesia</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_section_about">TENTANG</string>
+    <string name="settings_about_title">Tentang OneV</string>
+    <string name="settings_about_sub">Versi, arsitektur, limitasi jujur</string>
+    <string name="settings_section_engine">ENGINE</string>
+    <string name="settings_engine_core">Core engine</string>
+    <string name="settings_engine_apps">Aplikasi di katalog</string>
+    <string name="settings_engine_pinned">Aplikasi disematkan</string>
+    <string name="settings_engine_panels">Panel mengambang</string>
+    <string name="settings_engine_panels_value" tools:ignore="PluralsCandidate">%1$d dari 3</string>
+    <string name="settings_engine_theme">Tema</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_system">Sistem</string>
+
+    <!-- Floating windows -->
+    <string name="floating_section_freeform">APLIKASI FREEFORM</string>
+    <string name="freeform_headline_supported">Freeform dilaporkan</string>
+    <string name="freeform_headline_not_reported">Tidak dilaporkan</string>
+    <string name="freeform_headline_low_ram">Tidak tersedia (perangkat RAM rendah)</string>
+    <string name="freeform_expl_supported">Sistem melaporkan pengelolaan jendela freeform (FEATURE_FREEFORM_WINDOW_MANAGEMENT = true). Saat preferensi aktif, OneV meminta sistem meluncurkan aplikasi dengan batas jendela mengambang lewat ActivityOptions.setLaunchBounds. Ini tetap permintaan, bukan jaminan: produsen tetap dapat mengabaikannya dan membuka aplikasi layar penuh.</string>
+    <string name="freeform_expl_not_reported">Sistem tidak melaporkan dukungan freeform (FEATURE_FREEFORM_WINDOW_MANAGEMENT = false). OneV tetap mengirim permintaan batas lewat API publik ActivityOptions.setLaunchBounds, tetapi pada perangkat seperti Android 11/XOS permintaan itu biasanya diabaikan. OneV lalu mencoba layar terbagi; bila itu juga tidak tersedia, aplikasi terbuka layar penuh. Keberhasilan memanggil setLaunchBounds bukan bukti jendela freeform muncul. Jika Opsi pengembang perangkat tidak memiliki opsi freeform, OneV tidak dapat mengaktifkannya tanpa API tersembunyi atau root.</string>
+    <string name="freeform_expl_low_ram">Perangkat RAM rendah menonaktifkan jendela freeform. Aplikasi dibuka layar penuh.</string>
+    <string name="floating_requested_width">Lebar jendela yang diminta</string>
+    <string name="floating_requested_height">Tinggi jendela yang diminta</string>
+    <string name="floating_freeform_note">Batas dihitung di Rust, dipusatkan di area kerja, dan dibatasi ke layar yang dapat digunakan. OneV hanya dapat meminta batas melalui ActivityOptions.setLaunchBounds. OneV tidak dapat memindahkan, mengubah ukuran, atau menutup jendela aplikasi lain dengan API publik — kontrol freeform disediakan sistem bila perangkat mendukung.</string>
+    <string name="floating_open_dev_options">Buka Opsi pengembang</string>
+    <string name="floating_dev_options_hint">Di sebagian build Android 11 atau OEM, coba aktifkan \"Enable freeform windows\" dan/atau \"Force activities to be resizable\" di Opsi pengembang. Jika opsi itu tidak ada (umum pada ROM seperti XOS), build perangkat tidak menyediakan freeform untuk aplikasi pihak ketiga dan OneV tidak dapat mengaktifkannya tanpa API tersembunyi atau root. OneV lalu mencoba layar terbagi, dan bila tidak didukung juga, aplikasi terbuka layar penuh atau memakai panel mengambang milik OneV sendiri.</string>
+    <string name="floating_dev_options_failed">Tidak dapat membuka Opsi pengembang di perangkat ini.</string>
+    <string name="floating_panels_section">PANEL MENGAMBANG ONEV</string>
+    <string name="floating_panels_desc">Panel adalah jendela overlay milik OneV sendiri: peluncur kompak yang dapat Anda biarkan di layar bersama aplikasi lain. Maksimal 3 sekaligus.</string>
+    <string name="floating_no_panels">Belum ada panel mengambang terbuka.</string>
+    <string name="floating_panel_minimized">Diminimalkan · geser pil untuk memindahkan</string>
+    <string name="floating_panel_restore">Pulihkan</string>
+    <string name="floating_panel_minimize">Minimalkan</string>
+    <string name="floating_panel_close_cd">Tutup %1$s</string>
+    <string name="floating_new_panel">Panel mengambang baru</string>
+    <string name="floating_msg_overlay_required">Akses overlay diperlukan sebelum panel dapat ditampilkan. Berikan di Izin.</string>
+    <string name="floating_msg_service_failed">Tidak dapat memulai layanan sidebar.</string>
+    <string name="floating_msg_panel_opened">Panel dibuka. Geser header untuk memindahkan, atau sudut kanan bawah untuk mengubah ukuran.</string>
+    <string name="floating_msg_panel_limit">Batas panel tercapai (3). Tutup satu panel terlebih dahulu.</string>
+    <string name="floating_open_permissions">Buka izin</string>
+    <string name="floating_sidebar_not_running">Sidebar belum berjalan</string>
+    <string name="floating_actions_section">APA FUNGSI SETIAP AKSI</string>
+    <string name="floating_action_hide_title">Sembunyikan dock</string>
+    <string name="floating_action_hide_body">Hanya menutup permukaan peluncur yang muncul dari tepi. Layanan sidebar, pegangan tepi, dan panel mengambang tetap aktif.</string>
+    <string name="floating_action_minimize_title">Minimalkan panel</string>
+    <string name="floating_action_minimize_body">Menciutkan panel OneV menjadi pil kecil di sisi terdekat. Teks pencariannya dipertahankan; pulihkan mengembalikannya ke posisi semula.</string>
+    <string name="floating_action_close_title">Tutup panel</string>
+    <string name="floating_action_close_body">Menghapus jendela panel OneV itu dan kueri pencarian sementaranya. Panel lain dan sidebar tidak terpengaruh.</string>
+    <string name="floating_action_close_app_title">Tutup atau hentikan aplikasi</string>
+    <string name="floating_action_close_app_body">OneV tidak pernah memaksa menghentikan aplikasi lain. Gunakan Recents atau Info aplikasi Android; menutup panel OneV tidak menghentikan aplikasi yang diluncurkan darinya.</string>
+
+    <!-- Appearance -->
+    <string name="appearance_theme_section">TEMA</string>
+    <string name="appearance_theme_note">OneV sepenuhnya monokrom. Sistem mengikuti pengaturan mode gelap Android.</string>
+    <string name="appearance_handle_section">PEGANGAN TEPI</string>
+    <string name="appearance_handle_left">Tepi kiri</string>
+    <string name="appearance_handle_right">Tepi kanan</string>
+    <string name="appearance_handle_position">Posisi vertikal</string>
+    <string name="appearance_handle_width">Lebar pegangan</string>
+    <string name="appearance_handle_height">Tinggi pegangan</string>
+    <string name="appearance_handle_opacity">Opasitas pegangan</string>
+    <string name="appearance_handle_tap_title">Buka dock saat diketuk</string>
+    <string name="appearance_handle_tap_desc">Mengetuk pegangan langsung membuka dock; menggeser tetap berfungsi.</string>
+    <string name="appearance_drawer_section">BROWSER &amp; DOCK</string>
+    <string name="appearance_dock_width">Lebar dock kompak</string>
+    <string name="appearance_drawer_width">Lebar browser aplikasi</string>
+    <string name="appearance_drawer_note">Lebar browser adalah fraksi lebar layar, dibatasi 280dp–480dp oleh engine Rust.</string>
+    <string name="appearance_dim_title">Redupkan latar</string>
+    <string name="appearance_dim_desc">Menggelapkan aplikasi di belakang dock/browser.</string>
+    <string name="appearance_show_labels_title">Tampilkan nama aplikasi di browser</string>
+    <string name="appearance_show_labels_desc">Dock kompak selalu hanya ikon; nama muncul saat tekan lama. Browser dan panel mengambang dapat menampilkan label.</string>
+    <string name="appearance_haptics_title">Umpan balik haptik</string>
+    <string name="appearance_haptics_desc">Getaran singkat saat geser pegangan dimulai dan saat diketuk.</string>
+    <string name="appearance_reduce_motion_title">Kurangi gerakan</string>
+    <string name="appearance_reduce_motion_desc">Lewati animasi geser dan animasi ukuran pegangan.</string>
+    <string name="appearance_reset_section">ATUR ULANG</string>
+    <string name="appearance_reset_button">Pulihkan tampilan default</string>
+    <string name="appearance_preview">PRATINJAU</string>
+
+    <!-- Permissions -->
+    <string name="perm_section_required">DIPERLUKAN UNTUK OVERLAY</string>
+    <string name="perm_overlay_title">Tampilan di atas aplikasi lain</string>
+    <string name="perm_overlay_sub_granted">Diberikan — OneV dapat menggambar pegangan tepi dan panel mengambang.</string>
+    <string name="perm_overlay_sub_denied">Belum diberikan — diperlukan untuk pegangan tepi dan panel mengambang.</string>
+    <string name="perm_overlay_trailing_allowed">DIIZINKAN</string>
+    <string name="perm_overlay_trailing_denied">DITOLAK</string>
+    <string name="perm_overlay_note">OneV menggunakan izin ini hanya untuk menggambar pegangan tepi, dock/browser, dan panel peluncur miliknya sendiri di atas aplikasi lain. OneV tidak dapat membaca atau mengendalikan jendela aplikasi lain.</string>
+    <string name="perm_notif_section">NOTIFIKASI</string>
+    <string name="perm_notif_title">Notifikasi layanan foreground</string>
+    <string name="perm_notif_sub_allowed_req">Diizinkan — notifikasi berkelanjutan membuat sidebar yang berjalan tetap terlihat dan dapat dihentikan.</string>
+    <string name="perm_notif_sub_allowed">Diaktifkan pada versi Android ini.</string>
+    <string name="perm_notif_sub_denied_req">Tidak diizinkan — layanan tetap berjalan, tetapi Android 13+ dapat menyembunyikan notifikasinya.</string>
+    <string name="perm_notif_sub_not_required">Tidak diperlukan pada versi Android ini.</string>
+    <string name="perm_notif_trailing_on">AKTIF</string>
+    <string name="perm_notif_trailing_off">MATI</string>
+    <string name="perm_notif_trailing_na">T/A</string>
+    <string name="perm_notif_note">Saat sidebar aktif, OneV menampilkan satu notifikasi berkelanjutan berprioritas rendah dengan aksi Hentikan. Android 13 dan lebih baru memerlukan izin sebelum aplikasi dapat menampilkannya.</string>
+    <string name="perm_notif_allow_button">Izinkan notifikasi</string>
+    <string name="perm_battery_section">BATERAI</string>
+    <string name="perm_battery_title">Optimasi baterai</string>
+    <string name="perm_battery_sub_exempt">OneV dikecualikan dari optimasi baterai.</string>
+    <string name="perm_battery_sub_optimized">Belum dikecualikan. Beberapa perangkat dapat menjeda atau menghentikan sidebar setelah layar mati.</string>
+    <string name="perm_battery_trailing_exempt">DIKECUALIKAN</string>
+    <string name="perm_battery_trailing_optimized">DIOPTIMALKAN</string>
+    <string name="perm_startup_section">STARTUP</string>
+    <string name="perm_boot_title">Jalankan sidebar saat boot</string>
+    <string name="perm_boot_desc">Setelah reboot atau pembaruan aplikasi, OneV meminta sistem memulai sidebar jika akses overlay masih diberikan. OS dapat menolak peluncuran latar belakang.</string>
+    <string name="perm_compat_section">KOMPATIBILITAS PERANGKAT</string>
+    <string name="perm_compat_low_ram">Perangkat RAM rendah</string>
+    <string name="perm_compat_yes">Ya</string>
+    <string name="perm_compat_no">Tidak</string>
+    <string name="perm_compat_overlay_now">Akses overlay sekarang</string>
+    <string name="perm_compat_android_version">Versi Android</string>
+    <string name="perm_compat_manufacturer">Produsen perangkat</string>
+    <string name="perm_compat_model">Model perangkat</string>
+    <string name="perm_compat_api_level">Level API</string>
+    <string name="perm_compat_freeform_status">Status permintaan freeform</string>
+    <string name="perm_compat_freeform_feature">Fitur freeform sistem</string>
+    <string name="perm_compat_pip">Picture-in-Picture</string>
+    <string name="perm_compat_notif_perm">Izin notifikasi</string>
+    <string name="perm_compat_fgs">Layanan foreground sidebar</string>
+    <string name="perm_compat_fgs_running">Berjalan</string>
+    <string name="perm_compat_fgs_stopped">Tidak berjalan</string>
+    <string name="perm_compat_notif_granted">Diizinkan</string>
+    <string name="perm_compat_notif_denied">Tidak diizinkan</string>
+    <string name="perm_compat_dev_freeform">Opsi pengembang: Enable freeform windows</string>
+    <string name="perm_compat_dev_force_resizable">Opsi pengembang: Force activities to be resizable</string>
+    <string name="perm_compat_dev_unknown">Tidak diketahui / tidak dapat dibaca</string>
+    <string name="perm_msg_notif_granted">Izin notifikasi diberikan.</string>
+    <string name="perm_msg_notif_denied">Izin notifikasi tidak diberikan. Sidebar tetap dapat berjalan, tetapi Android 13+ dapat menyembunyikan notifikasinya.</string>
+    <string name="perm_dialog_notif_runtime_title">Izinkan notifikasi</string>
+    <string name="perm_dialog_notif_settings_title">Pengaturan notifikasi</string>
+    <string name="perm_dialog_notif_runtime_message">Android 13 dan lebih baru meminta izin notifikasi per aplikasi. OneV menampilkan satu notifikasi berkelanjutan berprioritas rendah saat sidebar berjalan, dengan aksi Hentikan.\n\nKetuk Lanjutkan lalu pilih Izinkan. Anda dapat mencabutnya kapan saja di pengaturan sistem.</string>
+    <string name="perm_dialog_notif_settings_message">OneV menampilkan notifikasi berkelanjutan berprioritas rendah saat sidebar berjalan. Gunakan layar berikutnya untuk meninjau pengaturan notifikasi untuk OneV.</string>
+    <string name="perm_msg_notif_settings_failed">Tidak dapat membuka pengaturan notifikasi di perangkat ini.</string>
+    <string name="perm_dialog_battery_message">Android dapat menjeda atau menghentikan layanan latar belakang untuk menghemat baterai, dan beberapa produsen lebih agresif.\n\nDi layar berikutnya (Optimasi baterai), pilih OneV dan atur ke \"Jangan optimalkan\" atau \"Tanpa batas\". OneV tidak dapat menjamin eksekusi latar belakang.</string>
+    <string name="perm_msg_battery_settings_failed">Tidak dapat membuka pengaturan optimasi baterai di perangkat ini.</string>
+
+    <!-- Launch feedback -->
+    <string name="launch_error_no_activity">Aktivitas peluncur tidak ditemukan untuk %1$s.</string>
+    <string name="launch_error_failed">Tidak dapat meluncurkan aplikasi.</string>
+    <string name="launch_error_catalog">Aplikasi tidak tersedia di katalog.</string>
+    <string name="engine_error_panel_limit">Batas panel tercapai (3). Tutup satu panel mengambang terlebih dahulu.</string>
+    <string name="engine_error_unknown_package">Aplikasi tidak ditemukan di katalog.</string>
+    <string name="engine_error_generic">Terjadi kesalahan pada engine.</string>
+
+    <!-- Edge handle -->
+    <string name="handle_content_description">Pegangan tepi OneV</string>
+    <string name="handle_open_action">Buka dock OneV</string>
+
+    <!-- About -->
+    <string name="about_subtitle">Peluncur sidebar mengambang dengan core engine Rust dan shell Android native.</string>
+    <string name="about_info_version">Versi</string>
+    <string name="about_info_build_type">Jenis build</string>
+    <string name="about_info_core">Core engine</string>
+    <string name="about_info_sdk">SDK min / target</string>
+    <string name="about_info_ui">UI</string>
+    <string name="about_section_architecture">ARSITEKTUR</string>
+    <string name="about_bullet_rust">Core Rust (onev-core) memiliki konfigurasi, katalog aplikasi, peringkat pencarian, favorit, urutan khusus, penggunaan, state machine sidebar, dan seluruh geometri jendela. Dikompilasi menjadi libonev_core.so untuk arm64-v8a, armeabi-v7a, dan x86_64.</string>
+    <string name="about_bullet_kotlin">Kotlin adalah lapisan platform tipis: overlay WindowManager, penemuan PackageManager, peluncuran Activity, izin, dan render Compose.</string>
+    <string name="about_bullet_ui">Setiap perubahan UI adalah perintah JSON ke engine; UI merender snapshot immutable dan menyimpan satu dokumen state JSON lewat DataStore.</string>
+    <string name="about_section_real">YANG NYATA</string>
+    <string name="about_bullet_state">Geser pegangan tepi, keputusan buka/tutup dock, dan rencana peluncuran sekali pakai dihitung oleh state machine Rust.</string>
+    <string name="about_bullet_catalog">Aplikasi terinstal hanya berasal dari kueri peluncur PackageManager Android — tanpa daftar hardcoded dan tanpa ikon pengganti.</string>
+    <string name="about_bullet_panels">Panel mengambang adalah jendela overlay milik OneV sendiri: pindah, ubah ukuran, minimalkan, pulihkan, dan tutup berfungsi penuh serta ditegakkan geometri Rust.</string>
+    <string name="about_bullet_freeform">Freeform untuk aplikasi lain diminta dengan ActivityOptions.setLaunchBounds publik. OneV selalu mengirim permintaan batas saat preferensi freeform aktif (kecuali perangkat RAM rendah), tetapi sistem/OEM tetap penentu akhir dan aplikasi bisa terbuka layar penuh.</string>
+    <string name="about_section_limits">LIMITASI JUJUR</string>
+    <string name="about_limit_other_windows">OneV tidak dapat memindahkan, mengubah ukuran, atau menutup jendela aplikasi lain dengan API publik Android. Caption dan kontrol freeform disediakan sistem bila tersedia.</string>
+    <string name="about_limit_freeform">Dukungan freeform bervariasi menurut produsen dan dapat memerlukan opsi pengembang seperti \"Enable freeform windows\" atau \"Force activities to be resizable\". Jika build perangkat tidak menyediakan freeform, aplikasi akan terbuka layar penuh.</string>
+    <string name="about_limit_service">Sidebar adalah layanan foreground. Android dan pengelola baterai produsen dapat menghentikannya; keberlangsungan di latar belakang tidak dijamin.</string>
+    <string name="about_limit_no_root">Tanpa root, tanpa API tersembunyi, tanpa Accessibility Service, tanpa perintah shell.</string>
+    <string name="about_limit_testing">Build ini diverifikasi dengan unit test Rust, unit test JVM, kompilasi, dan lint — bukan pada perangkat fisik atau emulator di lingkungan build.</string>
+
+    <string name="launch_split_requested">Mencoba membuka aplikasi dalam layar terbagi.</string>
+    <string name="launch_normal_fallback">Perangkat tidak mendukung mode jendela yang diminta. Aplikasi dibuka normal.</string>
+    <string name="launch_normal_direct">Dibuka layar penuh.</string>
+    <string name="launch_mode_title">Mode peluncuran aplikasi</string>
+    <string name="launch_mode_desc">OneV memilih mode terbaik yang tersedia. Setiap mode tetap berupa permintaan ke Android dan dapat diabaikan sistem.</string>
+    <string name="launch_mode_automatic">Otomatis</string>
+    <string name="launch_mode_automatic_desc">Jendela mengambang, lalu layar terbagi, lalu layar penuh.</string>
+    <string name="launch_mode_freeform">Utamakan jendela mengambang</string>
+    <string name="launch_mode_freeform_desc">Mengirim batas jendela lewat API publik. Jika ditolak, OneV mencoba layar terbagi.</string>
+    <string name="launch_mode_split">Utamakan layar terbagi</string>
+    <string name="launch_mode_split_desc">Meminta peluncuran berdampingan. Bergantung pada dukungan multi-jendela perangkat.</string>
+    <string name="launch_mode_normal">Selalu buka normal</string>
+    <string name="launch_mode_normal_desc">Selalu membuka aplikasi layar penuh.</string>
+    <string name="perm_dev_guide_section">PANDUAN OPSI PENGEMBANG</string>
+    <string name="perm_dev_guide_title">Aktifkan freeform di Android</string>
+    <string name="perm_dev_guide_desc">Panduan ini hanya berlaku bila ROM menyediakan opsi tersebut. Banyak ROM, termasuk sebagian XOS, menyembunyikan atau menghapus opsi freeform; OneV tidak dapat memaksanya tanpa API tersembunyi atau root.</string>
+    <string name="perm_dev_step_1">Buka Opsi pengembang Android. Bila belum aktif, buka Pengaturan, Tentang ponsel, lalu ketuk Nomor build tujuh kali.</string>
+    <string name="perm_dev_step_2">Aktifkan \"Enable freeform windows\".</string>
+    <string name="perm_dev_step_3">Aktifkan \"Force activities to be resizable\".</string>
+    <string name="perm_dev_step_4">Mulai ulang perangkat.</string>
+    <string name="perm_dev_step_5">Kembali ke OneV lalu buka layar ini untuk menjalankan diagnostik kompatibilitas.</string>
+    <string name="perm_dev_guide_manual">Jika tombol di bawah tidak membuka halaman yang diminta, ikuti langkah manual di atas melalui Pengaturan sistem.</string>
+    <string name="perm_dev_open_developer_options">Buka Opsi pengembang</string>
+    <string name="perm_dev_open_app_details">Buka detail aplikasi OneV</string>
+    <string name="perm_dev_settings_failed">Tidak dapat membuka halaman Pengaturan di perangkat ini. Ikuti langkah manual di atas.</string>
+    <string name="perm_compat_unknown">Tidak diketahui</string>
+    <string name="perm_compat_split">Dukungan layar terbagi</string>
+    <string name="perm_compat_split_yes">Kemungkinan didukung</string>
+    <string name="perm_compat_split_no">Kemungkinan tidak didukung</string>
+    <string name="perm_compat_write_secure">Izin WRITE_SECURE_SETTINGS</string>
+    <string name="perm_secure_section">AKSES LANJUTAN (ADB)</string>
+    <string name="perm_secure_title">Izin WRITE_SECURE_SETTINGS</string>
+    <string name="perm_secure_desc">Izin ini hanya dapat diberikan lewat ADB atau Wireless Debugging. Aplikasi biasa tidak dapat memberikannya sendiri. OneV tidak mengubah setelan apa pun tanpa tombol eksplisit di bawah.</string>
+    <string name="perm_secure_not_granted_hint">Jalankan perintah di atas dari komputer, lalu buka kembali layar ini. Jika ADB tidak tersedia, fitur ini dapat diabaikan; freeform tetap bergantung pada dukungan ROM.</string>
+    <string name="perm_secure_copy">Salin perintah ADB</string>
+    <string name="perm_secure_copied">Perintah ADB disalin ke papan klip.</string>
+    <string name="perm_secure_enable">Aktifkan setelan freeform</string>
+    <string name="perm_secure_restore">Pulihkan nilai asli</string>
+    <string name="perm_secure_enable_confirm">OneV akan menulis dua setelan global yang sudah ada di ROM: %1$s = 1 dan %2$s = 1. Nilai asli disimpan lebih dulu dan dapat dipulihkan kapan saja. Izin ini tidak menjamin freeform berfungsi.</string>
+    <string name="perm_secure_restore_confirm">OneV akan mengembalikan setelan global ke nilai yang disimpan sebelum OneV mengubahnya.</string>
+    <string name="perm_secure_no_keys">Setelan freeform tidak ditemukan di ROM ini. OneV tidak membuat setelan baru yang tidak dikenal.</string>
+    <string name="perm_secure_note">Hanya kunci AOSP terdokumentasi (enable_freeform_support dan force_resizable_activities) yang disentuh, dan hanya bila sudah ada. Setiap penulisan diverifikasi dengan membaca ulang. WRITE_SECURE_SETTINGS tidak otomatis mengaktifkan freeform dan perilakunya dapat berbeda antar produsen.</string>
+    <string name="perm_secure_enabled">Setelan freeform diaktifkan. Mulai ulang perangkat agar berlaku.</string>
+    <string name="perm_secure_restored">Nilai asli dipulihkan. Mulai ulang perangkat agar berlaku.</string>
+    <string name="perm_secure_no_change">Tidak ada perubahan; setelan sudah bernilai yang diminta.</string>
+    <string name="perm_secure_err_not_granted">Izin WRITE_SECURE_SETTINGS belum diberikan. Jalankan perintah ADB di atas.</string>
+    <string name="perm_secure_err_no_keys">Setelan freeform tidak ada di ROM ini; tidak ada yang diubah.</string>
+    <string name="perm_secure_err_no_originals">Nilai asli belum tersimpan, jadi tidak ada yang dapat dipulihkan.</string>
+    <string name="perm_secure_err_write">Penulisan setelan gagal atau tidak terverifikasi. Tidak ada perubahan lebih lanjut.</string>
+    <string name="perm_compat_note">Nilai di atas dibaca langsung dari sistem saat layar ini dibuka. Dukungan layar terbagi adalah perkiraan dari level API dan status RAM rendah karena Android tidak menyediakan API publik untuk memastikannya. Izin overlay tidak mengaktifkan freeform: overlay hanya untuk menggambar pegangan, dock, dan panel OneV. Freeform bergantung pada fitur sistem dan kebijakan produsen; bila fitur freeform tidak dilaporkan atau diabaikan, aplikasi akan terbuka layar penuh dan OneV tidak dapat memaksanya tanpa API tersembunyi atau root. Akses overlay dapat dicabut kapan saja; eksekusi latar belakang layanan foreground tidak dijamin karena penghemat baterai produsen dapat menghentikannya.</string>
+
+    <string name="launch_freeform_requested">Jendela mengambang berhasil diminta.</string>
+    <string name="launch_freeform_requested_unreported">Jendela mengambang berhasil diminta. Perangkat tidak melaporkan dukungan freeform, jadi sistem mungkin membuka aplikasi layar penuh.</string>
+</resources>

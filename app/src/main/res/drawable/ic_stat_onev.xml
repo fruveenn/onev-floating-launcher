@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Edge handle: a bar attached to the left edge. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3,5h4v14h-4z" />
+    <!-- Launcher rows. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10,7h9v2h-9z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10,11h7v2h-7z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10,15h5v2h-5z" />
+</vector>

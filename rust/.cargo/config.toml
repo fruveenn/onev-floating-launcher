@@ -1,0 +1,19 @@
+# Cargo configuration for OneV Android builds.
+#
+# Linkers (aarch64-linux-android26-clang, armv7a-linux-androideabi26-clang and
+# x86_64-linux-android26-clang from the Android NDK) are injected by Gradle as
+# CARGO_TARGET_<TRIPLE>_LINKER environment variables, because their location
+# depends on where the Android SDK/NDK is installed on the build machine.
+# See app/build.gradle.kts -> registerRustTasks().
+#
+# 16 KB page-size alignment is required for native libraries on Android 15+
+# devices that boot with 16 KB memory pages (arm64 and x86_64).
+
+[target.aarch64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
+
+[target.x86_64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
+
+[target.armv7-linux-androideabi]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=4096"]
