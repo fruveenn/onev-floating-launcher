@@ -37,6 +37,7 @@ import com.onev.app.window.core.EngineSnapshot
 import com.onev.app.window.data.AppEntry
 import com.onev.app.window.ui.components.AppIcon
 import com.onev.app.window.ui.components.IconAction
+import com.onev.app.window.ui.components.OnevWordmark
 import com.onev.app.window.ui.theme.OnevType
 
 /**
@@ -83,11 +84,9 @@ fun CompactDock(
             modifier = Modifier.fillMaxWidth().height(46.dp).padding(start = 10.dp, end = 2.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(
-                text = stringResource(R.string.brand_wordmark),
-                style = OnevType.wordmark.copy(fontSize = 15.sp, lineHeight = 18.sp, fontWeight = FontWeight.Bold),
-                color = foreground,
-                maxLines = 1,
+            OnevWordmark(
+                tint = foreground,
+                modifier = Modifier.height(12.dp).width(46.dp),
             )
             Spacer(Modifier.weight(1f))
             IconAction(

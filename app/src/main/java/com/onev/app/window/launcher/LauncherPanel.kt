@@ -44,6 +44,7 @@ import com.onev.app.window.ui.components.AppRow
 import com.onev.app.window.ui.components.Hairline
 import com.onev.app.window.ui.components.IconAction
 import com.onev.app.window.ui.components.NoticeStrip
+import com.onev.app.window.ui.components.OnevWordmark
 import com.onev.app.window.ui.components.QuietButton
 import com.onev.app.window.ui.components.SearchField
 import com.onev.app.window.ui.components.SectionLabel
@@ -124,7 +125,7 @@ fun LauncherPanel(
         ) {
             if (title == null) {
                 Row(verticalAlignment = Alignment.Bottom, modifier = Modifier.weight(1f)) {
-                    Text(stringResource(R.string.brand_wordmark), style = OnevType.wordmarkLarge, color = colors.text)
+                    OnevWordmark(tint = colors.text, modifier = Modifier.height(18.dp).width(68.dp))
                     Spacer(Modifier.width(8.dp))
                     SectionLabel(
                         stringResource(R.string.launcher_floating_launcher),

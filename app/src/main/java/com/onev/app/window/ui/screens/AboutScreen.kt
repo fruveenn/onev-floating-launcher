@@ -7,11 +7,13 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -20,6 +22,8 @@ import com.onev.app.window.R
 import com.onev.app.window.core.EngineSnapshot
 import com.onev.app.window.ui.components.InfoRow
 import com.onev.app.window.ui.components.OnevCard
+import com.onev.app.window.ui.components.OnevMark
+import com.onev.app.window.ui.components.OnevWordmark
 import com.onev.app.window.ui.components.SectionLabel
 import com.onev.app.window.ui.theme.OnevDesign
 import com.onev.app.window.ui.theme.OnevType
@@ -34,7 +38,11 @@ fun AboutScreen(snapshot: EngineSnapshot) {
             .padding(horizontal = 20.dp)
             .padding(top = 18.dp, bottom = 28.dp),
     ) {
-        Text("OneV", style = OnevType.display, color = colors.text)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            OnevMark(modifier = Modifier.size(28.dp), tint = colors.text)
+            Spacer(Modifier.width(10.dp))
+            OnevWordmark(modifier = Modifier.height(24.dp).width(91.dp), tint = colors.text)
+        }
         Spacer(Modifier.height(6.dp))
         Text(
             text = stringResource(R.string.brand_tagline),

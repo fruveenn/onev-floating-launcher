@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fruveenn/fruveenn/main/assets/onev-lockup-white.png" />
+    <img src="https://raw.githubusercontent.com/fruveenn/fruveenn/main/assets/onev-lockup-dark.png" alt="OneV" width="260" />
+  </picture>
+</p>
+
 # OneV — Floating Sidebar Launcher
 
 Aplikasi Android native (Kotlin + Jetpack Compose) dengan **core engine Rust**

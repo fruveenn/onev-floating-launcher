@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="121dp"
+    android:height="32dp"
+    android:viewportWidth="242"
+    android:viewportHeight="64">
+    <!-- Official OneV wordmark (242x64 grid); tint at usage site. -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M10,0H38L48,10V54L38,64H10L0,54V10L10,0ZM16,12L12,16V48L16,52H32L36,48V16L32,12H16Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M64,64V0H78L100,42V0H114V64H100L78,22V64H64Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M130,0H168V12H144V26H164V38H144V52H170V64H130V0Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M186,0H200L214,44L228,0H242L222,64H206L186,0Z" />
+</vector>

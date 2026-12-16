@@ -4,18 +4,16 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
-    <!-- Edge handle: a bar attached to the left edge. -->
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M3,5h4v14h-4z" />
-    <!-- Launcher rows. -->
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M10,7h9v2h-9z" />
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M10,11h7v2h-7z" />
-    <path
-        android:fillColor="#FFFFFFFF"
-        android:pathData="M10,15h5v2h-5z" />
+    <!-- Official OneV mark scaled to a 24dp monochrome status icon. -->
+    <group
+        android:scaleX="0.375"
+        android:scaleY="0.375"
+        android:translateY="0.1875">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M8,12L12,8H21.25L31.25,35.5V55L8,12Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M56,12L52,8H42.75L32.75,35.5V55L56,12Z" />
+    </group>
 </vector>

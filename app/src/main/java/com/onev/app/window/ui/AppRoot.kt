@@ -62,6 +62,7 @@ import com.onev.app.window.permissions.PermissionManager
 import com.onev.app.window.sidebar.SidebarRuntime
 import com.onev.app.window.ui.components.Hairline
 import com.onev.app.window.ui.components.IconAction
+import com.onev.app.window.ui.components.OnevWordmark
 import com.onev.app.window.ui.components.SectionLabel
 import com.onev.app.window.ui.screens.AboutScreen
 import com.onev.app.window.ui.screens.AppearanceScreen
@@ -250,7 +251,7 @@ private fun AppTopBar(route: String, canGoBack: Boolean, running: Boolean, onBac
                     modifier = Modifier.padding(start = 6.dp).weight(1f),
                     verticalAlignment = Alignment.Bottom,
                 ) {
-                    Text(stringResource(R.string.brand_wordmark), style = OnevType.wordmarkLarge, color = colors.text)
+                    OnevWordmark(tint = colors.text, modifier = Modifier.height(18.dp).width(68.dp))
                     Spacer(Modifier.width(8.dp))
                     SectionLabel(stringResource(R.string.top_tagline), modifier = Modifier.padding(bottom = 5.dp))
                 }
